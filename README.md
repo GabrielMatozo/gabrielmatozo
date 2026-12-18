@@ -1,19 +1,22 @@
 <h2 align="center">Gabriel Matozo</h2>
 
 <p align="center">
-  Python Backend Developer • Cybersecurity & Fraud Prevention • SQL
+  Python Backend Developer · Anti-Fraud Systems, AppSec & CSIRT · Safe Rust CLI
 </p>
 
 <p align="center">
-  Building backend systems for financial anti-fraud products, with a hands-on background in fraud investigation, CSIRT, and Python automation.
+  Building Python REST APIs for financial anti-fraud products at Topaz, with 3 years of prior experience in CSIRT, digital forensics, and fraud investigation.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gabrielmatozo">
+  <a href="https://matozo.com.br/">
+    <img src="https://img.shields.io/badge/Portfolio-matozo.com.br-21559C?style=flat-square" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/gabrielmatozo/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" />
   </a>
-  <a href="https://gabrielmatozo.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-18181B?style=flat-square" alt="Portfolio" />
+  <a href="https://crates.io/crates/gronx">
+    <img src="https://img.shields.io/crates/v/gronx?style=flat-square&label=crates.io%20gronx" alt="gronx on crates.io" />
   </a>
   <a href="mailto:contato.gmatozo@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square" alt="Email" />
@@ -24,27 +27,28 @@
 
 ### About
 
-Software engineer with **4+ years in the financial anti-fraud ecosystem** (5+ years in IT), combining production **Python backend development** with a 3-year background in **Cybersecurity and Fraud Prevention** at Topaz.
+Software engineer with **4+ years in the financial anti-fraud ecosystem** (5+ years in IT), combining production **Python backend development** with a 3-year background in **Cybersecurity, CSIRT, and Fraud Prevention** at Topaz.
 
-I spent 3 years investigating financial fraud and security incidents (CSIRT), running SQL log analysis, conducting forensic triage on compromised hosts, and building Python scripts to speed up security operations. Today, I work as a Backend Developer building and maintaining the Python APIs banks use to manage Topaz's anti-fraud products.
-
-Since most of my day-to-day work lives in private enterprise repositories, I use this space for open-source contributions, personal projects, and Python automation workflows with local LLMs on Linux.
+I spent 3 years investigating financial fraud and security incidents, correlating logs in SQL, running remote forensic triage (browser history, MD5 hashes, memory dumps, VirusTotal IoCs), and building Python operational automation. Today I build and maintain the FastAPI and Flask REST APIs banks use to operate anti-fraud products, while leading backend engineering at [Mazotech Sistemas](https://github.com/mazotech-sistemas).
 
 ---
 
-### What I Work With
+### Featured Projects & Case Studies
 
-- **Backend Engineering:** Building and maintaining REST APIs in Python (`FastAPI`, `Flask`) for financial anti-fraud management platforms, using Clean Architecture, SOLID, and secure coding practices.
-- **Quality & Delivery:** Writing automated tests with `Pytest` and `Gherkin` (TDD/BDD), standardizing environments with `Docker` and `Linux`, and shipping through `CI/CD` pipelines.
-- **Fraud & Incident Investigation:** Cross-referencing large datasets with `SQL`, analyzing system logs, performing forensic triage (memory dumps, MD5 hashes, IoC enrichment with VirusTotal), detecting self-fraud, and aligning controls with `BACEN` and `LGPD` requirements.
-- **Open Source & AI:** Active open-source contributor and builder of local LLM / Python automation workflows.
+| Project | Focus | Links |
+| :--- | :--- | :--- |
+| **gronx** | 100% safe Rust (`#![forbid(unsafe_code)]`) port of `gron` with linear `O(N)` `--ungron` (1M items in ~354 ms) and adversarial payload limits | [GitHub](https://github.com/GabrielMatozo/gronx) · [crates.io](https://crates.io/crates/gronx) · [Case Study](https://matozo.com.br/en/projects/gronx/) |
+| **Planning Poker** | Real-time estimation app (React, TypeScript, Firebase RTDB) with server-enforced vote privacy rules and 4-layer test suite | [GitHub](https://github.com/GabrielMatozo/planning-poker) · [Live App](https://planning-poker-deck.web.app) · [Case Study](https://matozo.com.br/en/projects/planning-poker/) |
+| **MTools: Anti-Fraud Ops** | Daily-use Python/Flask desktop binary (PyInstaller) with Fernet + OS keyring encryption and 100% coverage across 2,150+ tests | [Case Study](https://matozo.com.br/en/projects/mtools-ops-automation/) |
+| **IDOR Forensic Pipeline** | Deterministic Python pipeline over 4.47M HTTP logs with dual SHA-256 chain of custody, hybrid GenAI agent, and PDF reporting | [Case Study](https://matozo.com.br/en/projects/forensic-idor-pipeline/) |
+| **Mazotech Multi-Tenant Core** | Shared FastAPI, LangGraph, PostgreSQL, Celery, and Redis architecture powering 10 SMB verticals without code forks | [Case Study](https://matozo.com.br/en/projects/mazo-whatsapp-saas/) |
 
 ---
 
-### Technical Focus
+### Technical Stack
 
 | Area | Stack & Practices |
 | :--- | :--- |
-| **Backend & Testing** | `Python` `FastAPI` `Flask` `REST APIs` `SQL` `Pytest` `Gherkin (TDD/BDD)` `Clean Architecture` `SOLID` |
-| **Cybersecurity & Fraud** | `Fraud Prevention` `Incident Response (CSIRT)` `Log Analysis` `Forensic & Malware Triage` `VirusTotal (IoCs)` `Risk Analysis` `Secure Coding` `BACEN / LGPD` |
-| **Platform & Tooling** | `Linux` `Docker` `Git` `CI/CD` `Postman` `Jira` `Confluence` `Local LLMs & AI Agents` |
+| **Backend & Systems** | `Python` `FastAPI` `Flask` `Clean Architecture` `SOLID` `REST APIs` `Rust (CLI)` `TypeScript` |
+| **Security & Forensics** | `Fraud Prevention` `CSIRT` `Digital Forensics` `SHA-256 Chain of Custody` `AppSec` `BACEN / LGPD` |
+| **Data, Infra & Quality** | `SQL` `PostgreSQL` `Redis & Celery` `LangGraph` `Pytest` `Gherkin (BDD)` `Docker` `Linux` `CI/CD` |
