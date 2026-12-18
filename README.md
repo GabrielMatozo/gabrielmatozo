@@ -29,7 +29,7 @@
 
 Software engineer with **4+ years in the financial anti-fraud ecosystem** (5+ years in IT), combining production **Python backend development** with a 3-year background in **Cybersecurity, CSIRT, and Fraud Prevention** at Topaz.
 
-I spent 3 years investigating financial fraud and security incidents, correlating logs in SQL, running remote forensic triage (browser history, MD5 hashes, memory dumps, VirusTotal IoCs), and building Python operational automation. Today I build and maintain the FastAPI and Flask REST APIs banks use to operate anti-fraud products, while leading backend engineering at [Mazotech Sistemas](https://github.com/mazotech-sistemas).
+I spent 3 years investigating financial fraud and security incidents, correlating logs in SQL, running remote forensic triage (browser history, MD5 hashes, memory dumps, VirusTotal IoCs), and building Python operational automation. Today I build and maintain the FastAPI and Flask REST APIs banks use to operate anti-fraud products, while running [Mazotech Sistemas](https://mazotech.com.br), a software house and multi-product engineering factory.
 
 ---
 
@@ -41,7 +41,7 @@ I spent 3 years investigating financial fraud and security incidents, correlatin
 | **Planning Poker** | Real-time estimation app (React, TypeScript, Firebase RTDB) with server-enforced vote privacy rules and 4-layer test suite | [Live App](https://planning-poker-deck.web.app) · [Case Study](https://matozo.com.br/en/projects/planning-poker/) |
 | **MTools: Anti-Fraud Ops** | Daily-use Python/Flask desktop binary (PyInstaller) with Fernet + OS keyring encryption and 100% coverage across 2,150+ tests | [Case Study](https://matozo.com.br/en/projects/mtools-ops-automation/) |
 | **IDOR Forensic Pipeline** | Deterministic Python pipeline over 4.47M HTTP logs with dual SHA-256 chain of custody, hybrid GenAI agent, and PDF reporting | [Case Study](https://matozo.com.br/en/projects/forensic-idor-pipeline/) |
-| **Mazotech Multi-Tenant Core** | Shared FastAPI, LangGraph, PostgreSQL, Celery, and Redis architecture powering 10 SMB verticals without code forks | [Case Study](https://matozo.com.br/en/projects/mazo-whatsapp-saas/) |
+| **Mazotech Software Factory** | Software house & 17-submodule factory powering 14+ FastAPI/Next.js products (`mazo-nexus`, `mazo-inbox`, `mazo-core`, `mazo-ui`) via declarative Docker stacks and TDD/BDD gates | [mazotech.com.br](https://mazotech.com.br) · [Case Study](https://matozo.com.br/en/projects/mazo-whatsapp-saas/) |
 
 ---
 
