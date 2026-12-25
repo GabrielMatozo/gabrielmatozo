@@ -1,7 +1,7 @@
 <h2 align="center">Gabriel Matozo</h2>
 
 <p align="center">
-  Python Backend Developer · Anti-Fraud Systems, AppSec & CSIRT · Safe Rust CLI
+  Cybersecurity, Risk Management & Fraud Prevention | CSIRT, Forensics, AppSec & AML/OFD | Python, SQL, AWS, Docker
 </p>
 
 <p align="center">
