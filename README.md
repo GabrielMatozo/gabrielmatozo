@@ -18,7 +18,7 @@
   <a href="https://crates.io/crates/gronx">
     <img src="https://img.shields.io/crates/v/gronx?style=flat-square&label=crates.io%20gronx" alt="gronx on crates.io" />
   </a>
-  <a href="mailto:contato.gmatozo@gmail.com">
+  <a href="mailto:gabriel@matozo.com.br">
     <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square" alt="Email" />
   </a>
 </p>
@@ -41,7 +41,7 @@ I spent 3 years investigating financial fraud and security incidents, correlatin
 | **Planning Poker** | Real-time estimation app (React, TypeScript, Firebase RTDB) with server-enforced vote privacy rules and 4-layer test suite | [Live App](https://planning-poker-deck.web.app) · [Case Study](https://matozo.com.br/en/projects/planning-poker/) |
 | **MTools: Anti-Fraud Ops** | Daily-use Python/Flask desktop binary (PyInstaller) with Fernet + OS keyring encryption and 100% coverage across 2,150+ tests | [Case Study](https://matozo.com.br/en/projects/mtools-ops-automation/) |
 | **IDOR Forensic Pipeline** | Deterministic Python pipeline over 4.47M HTTP logs with dual SHA-256 chain of custody, hybrid GenAI agent, and PDF reporting | [Case Study](https://matozo.com.br/en/projects/forensic-idor-pipeline/) |
-| **Mazotech Software Factory** | Software house & 17-submodule factory powering 14+ FastAPI/Next.js products (`mazo-nexus`, `mazo-inbox`, `mazo-core`, `mazo-ui`) via declarative Docker stacks and TDD/BDD gates | [mazotech.com.br](https://mazotech.com.br) · [Case Study](https://matozo.com.br/en/projects/mazo-whatsapp-saas/) |
+| **Mazotech Software Factory** | Software house & factory with a 17-submodule Git hub powering 14+ FastAPI/Next.js products in total (12 systems in the public catalog) (`mazo-nexus`, `mazo-inbox`, `mazo-core`, `mazo-ui`) via declarative Docker stacks and TDD/BDD gates | [mazotech.com.br](https://mazotech.com.br) · [Case Study](https://matozo.com.br/en/projects/mazo-whatsapp-saas/) |
 
 ---
 
@@ -51,4 +51,4 @@ I spent 3 years investigating financial fraud and security incidents, correlatin
 | :--- | :--- |
 | **Backend & Systems** | `Python` `FastAPI` `Flask` `Clean Architecture` `SOLID` `REST APIs` `Rust (CLI)` `TypeScript` |
 | **Security & Forensics** | `Fraud Prevention` `CSIRT` `Digital Forensics` `SHA-256 Chain of Custody` `AppSec` `BACEN / LGPD` |
-| **Data, Infra & Quality** | `SQL` `PostgreSQL` `Redis & Celery` `LangGraph` `Pytest` `Gherkin (BDD)` `Docker` `Linux` `CI/CD` |
+| **Data, Infra & Quality** | `SQL` `AWS` `Grafana` `Kibana` `PostgreSQL` `Redis & Celery` `LangGraph` `Pytest` `Gherkin (BDD)` `Docker` `Linux` `CI/CD` |
