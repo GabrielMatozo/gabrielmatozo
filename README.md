@@ -37,11 +37,11 @@ I spent 3 years investigating financial fraud and security incidents, correlatin
 
 | Project | Focus | Links |
 | :--- | :--- | :--- |
-| **gronx** | 100% safe Rust (`#![forbid(unsafe_code)]`) port of `gron` with linear `O(N)` `--ungron` (1M items in ~354 ms) and adversarial payload limits | [GitHub](https://github.com/GabrielMatozo/gronx) · [crates.io](https://crates.io/crates/gronx) · [Case Study](https://matozo.com.br/en/projects/gronx/) |
-| **Planning Poker** | Real-time estimation app (React, TypeScript, Firebase RTDB) with server-enforced vote privacy rules and 4-layer test suite | [Live App](https://planning-poker-deck.web.app) · [Case Study](https://matozo.com.br/en/projects/planning-poker/) |
-| **MTools: Anti-Fraud Ops** | Daily-use Python/Flask desktop binary (PyInstaller) with Fernet + OS keyring encryption and 100% coverage across 2,150+ tests | [Case Study](https://matozo.com.br/en/projects/mtools-ops-automation/) |
 | **IDOR Forensic Pipeline** | Deterministic Python pipeline over 4.47M HTTP logs with dual SHA-256 chain of custody, hybrid GenAI agent, and PDF reporting | [Case Study](https://matozo.com.br/en/projects/forensic-idor-pipeline/) |
+| **MTools: Anti-Fraud Ops** | Daily-use Python/Flask desktop binary (PyInstaller) with Fernet + OS keyring encryption and 100% coverage across 2,150+ tests | [Case Study](https://matozo.com.br/en/projects/mtools-ops-automation/) |
+| **gronx** | 100% safe Rust (`#![forbid(unsafe_code)]`) port of `gron` with linear `O(N)` `--ungron` (1M items in ~354 ms) and adversarial payload limits | [GitHub](https://github.com/GabrielMatozo/gronx) · [crates.io](https://crates.io/crates/gronx) · [Case Study](https://matozo.com.br/en/projects/gronx/) |
 | **Mazotech Software Factory** | Software house & factory with a 17-submodule Git hub powering 14+ FastAPI/Next.js products in total (12 systems in the public catalog) (`mazo-nexus`, `mazo-inbox`, `mazo-core`, `mazo-ui`) via declarative Docker stacks and TDD/BDD gates | [mazotech.com.br](https://mazotech.com.br) · [Case Study](https://matozo.com.br/en/projects/mazo-whatsapp-saas/) |
+| **Planning Poker** | Real-time estimation app (React, TypeScript, Firebase RTDB) with server-enforced vote privacy rules and 4-layer test suite | [Live App](https://planning-poker-deck.web.app) · [Case Study](https://matozo.com.br/en/projects/planning-poker/) |
 
 ---
 
