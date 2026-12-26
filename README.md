@@ -1,7 +1,7 @@
 <h2 align="center">Gabriel Matozo</h2>
 
 <p align="center">
-  Cybersecurity, Risk Management & Fraud Prevention | CSIRT, Forensics, AppSec & AML/OFD | Python, SQL, AWS, Docker
+  Cybersecurity, Risk Management & Fraud Prevention | CSIRT, Forensics, AppSec & AML/OFD | Python, Rust, SQL, AWS, Docker
 </p>
 
 <p align="center">
