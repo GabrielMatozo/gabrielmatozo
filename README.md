@@ -1,11 +1,11 @@
 <h2 align="center">Gabriel Matozo</h2>
 
 <p align="center">
-  Cybersecurity, Risk Management & Fraud Prevention | CSIRT, Forensics, AppSec & AML/OFD | Python, Rust, SQL, AWS, Docker
+  Cybersecurity, Fraud Prevention & Risk Management | CSIRT, AppSec, AML/KYC & Python/AWS Engineering
 </p>
 
 <p align="center">
-  Building Python REST APIs for financial anti-fraud products at Topaz, with 3 years of prior experience in CSIRT, digital forensics, and fraud investigation.
+  4+ years in financial cybersecurity: 3 years in CSIRT, digital forensics & fraud investigation, now engineering Anti-Fraud, AML, KYC/EDD & COAF systems in Python and AWS at Topaz.
 </p>
 
 <p align="center">
@@ -27,9 +27,11 @@
 
 ### About
 
-Software engineer with **4+ years in the financial anti-fraud ecosystem** (5+ years in IT), combining production **Python backend development** with a 3-year background in **Cybersecurity, CSIRT, and Fraud Prevention** at Topaz.
+Cybersecurity & Anti-Fraud specialist with **4+ years in the financial sector** (5+ years in IT), combining **CSIRT, digital forensics, and risk management** with **production Python/AWS engineering** at Topaz.
 
-I spent 3 years investigating financial fraud and security incidents, correlating logs in SQL, running remote forensic triage (browser history, MD5 hashes, memory dumps, VirusTotal IoCs), and building Python operational automation. Today I build and maintain the FastAPI and Flask REST APIs banks use to operate anti-fraud products, while running [Mazotech Sistemas](https://mazotech.com.br), a software house and multi-product engineering factory.
+- **Background (CSIRT & Forensics):** Spent 3 years investigating financial fraud and security incidents (SQL/Kibana log correlation, remote forensic triage, memory dumps, VirusTotal IoCs, BACEN/LGPD controls) and built **MTools**, a Python/Flask automation app still used daily by operations.
+- **Current Focus (Anti-Fraud, AML & AppSec):** Build REST APIs and async workers (Python 3.13, FastAPI, Flask) for Anti-Fraud, AML, KYC/EDD, PEP/watchlist screening, and COAF regulatory reporting, operating on AWS (DynamoDB, SQS, S3, Lambda, CloudWatch, Terraform/IAM), Elasticsearch, PostgreSQL, and MongoDB with entity-level RBAC/SSO.
+- **Side Venture:** Founder at [Mazotech Sistemas](https://mazotech.com.br), an independent SaaS and automation studio built with FastAPI, Next.js, LangGraph, and shared `mazo-core`/`mazo-ui` packages.
 
 ---
 
@@ -37,10 +39,11 @@ I spent 3 years investigating financial fraud and security incidents, correlatin
 
 | Project | Focus | Links |
 | :--- | :--- | :--- |
-| **IDOR Forensic Pipeline** | Deterministic Python pipeline over 4.47M HTTP logs with dual SHA-256 chain of custody, hybrid GenAI agent, and PDF reporting | [Case Study](https://matozo.com.br/en/projects/forensic-idor-pipeline/) |
-| **MTools: Anti-Fraud Ops** | Daily-use Python/Flask desktop binary (PyInstaller) with Fernet + OS keyring encryption and 100% coverage across 2,150+ tests | [Case Study](https://matozo.com.br/en/projects/mtools-ops-automation/) |
+| **IDOR Forensic Pipeline** | Modular Python pipeline over 4.47M HTTP logs with SHA-256 + Ed25519 chain of custody, local Ollama analyst agent, and PDF reporting | [Case Study](https://matozo.com.br/en/projects/forensic-idor-pipeline/) |
+| **DFIR Automation** | Containerized FastAPI service (HTTP 202 async worker + SSE) for SIEM/EDR alert enrichment, local LLM triage, Argon2id auth, and DLP scanner | [Case Study](https://matozo.com.br/en/projects/dfir-automation/) |
 | **gronx** | 100% safe Rust (`#![forbid(unsafe_code)]`) port of `gron` with linear `O(N)` `--ungron` (1M items in ~354 ms) and adversarial payload limits | [GitHub](https://github.com/GabrielMatozo/gronx) · [crates.io](https://crates.io/crates/gronx) · [Case Study](https://matozo.com.br/en/projects/gronx/) |
-| **Mazotech Software Factory** | Software house & factory with a 17-submodule Git hub powering 14+ FastAPI/Next.js products in total (12 systems in the public catalog) (`mazo-nexus`, `mazo-inbox`, `mazo-core`, `mazo-ui`) via declarative Docker stacks and TDD/BDD gates | [mazotech.com.br](https://mazotech.com.br) · [Case Study](https://matozo.com.br/en/projects/mazo-whatsapp-saas/) |
+| **MTools: Anti-Fraud Ops** | Daily-use Python/Flask desktop binary (PyInstaller) with Fernet + OS keyring encryption and 100% coverage across 2,150+ tests | [Case Study](https://matozo.com.br/en/projects/mtools-ops-automation/) |
+| **Mazotech Shared Core** | Independent SaaS studio powered by `mazo-core`/`mazo-ui`, FastAPI/Next.js services, Pix integrations, and Pytest/Behave TDD/BDD gates | [mazotech.com.br](https://mazotech.com.br) · [Case Study](https://matozo.com.br/en/projects/mazo-whatsapp-saas/) |
 | **Planning Poker** | Real-time estimation app (React, TypeScript, Firebase RTDB) with server-enforced vote privacy rules and 4-layer test suite | [Live App](https://planning-poker-deck.web.app) · [Case Study](https://matozo.com.br/en/projects/planning-poker/) |
 
 ---
@@ -49,6 +52,6 @@ I spent 3 years investigating financial fraud and security incidents, correlatin
 
 | Area | Stack & Practices |
 | :--- | :--- |
-| **Backend & Systems** | `Python` `FastAPI` `Flask` `Clean Architecture` `SOLID` `REST APIs` `Rust (CLI)` `TypeScript` |
-| **Security & Forensics** | `Fraud Prevention` `CSIRT` `Digital Forensics` `SHA-256 Chain of Custody` `AppSec` `BACEN / LGPD` |
-| **Data, Infra & Quality** | `SQL` `AWS` `Grafana` `Kibana` `PostgreSQL` `Redis & Celery` `LangGraph` `Pytest` `Gherkin (BDD)` `Docker` `Linux` `CI/CD` |
+| **Security & Compliance** | `CSIRT` `Financial Anti-Fraud` `AML / KYC / EDD` `COAF Reporting` `Risk Management (BACEN/LGPD)` `AppSec` `RBAC / SSO` `Digital Forensics` `SHA-256 Custody` |
+| **Cloud & Data** | `AWS (DynamoDB, SQS, S3, Lambda, CloudWatch)` `Terraform` `IAM` `Elasticsearch` `PostgreSQL` `MongoDB` `SQL` `Redis & Celery` |
+| **Engineering & Quality** | `Python 3.13` `FastAPI` `Flask` `Async Workers` `Clean Architecture` `SOLID` `Rust (CLI)` `Pytest` `Gherkin (BDD)` `Docker` `Linux` `CI/CD` `Grafana` `Kibana` |
